@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #2a8cff;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.8rem;
+  box-shadow: 0 3px 8px rgba(42, 140, 255, 0.5);
+}
+
+#price-container {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(42, 140, 255, 0.3);
+  text-align: center;
+}
+
+#price-container > div:first-child {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+#price {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #2a8cff;
+  margin-bottom: 8px;
+}
+
+#price-status {
+  font-size: 1rem;
+  color: #666;
+  font-style: italic;
+}
+
+#chart-container {
+  max-width: 900px;
+  margin: 30px auto 50px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(42, 140, 255, 0.25);
+  padding: 20px;
+}
